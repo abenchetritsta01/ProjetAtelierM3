@@ -23,12 +23,12 @@ public class ConnectionPool {
             "jdbc:mysql://92.222.25.165:3306/m3_ebonny01"
         );
 
-        config.setUsername(
-            System.getenv("M3_DB_USER")
-        );
-        config.setPassword(
-            System.getenv("M3_DB_PASSWORD")
-        );
+        
+        
+        config.setUsername("m3_ebonny01");
+        config.setPassword("");
+
+
 
         config.setMaximumPoolSize(3);
 
