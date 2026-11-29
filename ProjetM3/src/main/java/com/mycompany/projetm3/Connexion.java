@@ -12,7 +12,7 @@ import com.zaxxer.hikari.HikariDataSource;
 import java.sql.Connection;
 import java.sql.SQLException;
 
-public class ConnectionPool {
+public class Connexion {
 
     private static HikariDataSource ds;
 
